@@ -1,5 +1,1 @@
-<div align="center">
-
-<img src="assets/kilux-dashboard.svg" alt="KILUX — perfil completo" width="100%">
-
-</div>
+<div align="center">\n\n<img src="assets/kilux-profile-animated.gif" alt="KILUXX — perfil de desenvolvedor animado" width="100%">\n\n</div>\n
