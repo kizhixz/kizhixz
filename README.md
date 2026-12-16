@@ -1,1 +1,0 @@
-<div align="center">\n\n<img src="assets/kilux-profile-animated.gif" alt="KILUXX — perfil de desenvolvedor animado" width="100%">\n\n</div>\n
