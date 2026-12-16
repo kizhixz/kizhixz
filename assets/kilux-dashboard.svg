@@ -1,0 +1,235 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="1780" viewBox="0 0 1600 1780" role="img" aria-labelledby="title desc">
+<title id="title">KILUX — Developer profile dashboard</title>
+<desc id="desc">A single dark futuristic profile dashboard for KILUX, with technologies, operating systems, AI tools, learning, coding-time estimate, projects and a decorative contribution snake.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#050509"/><stop offset=".48" stop-color="#100d19"/><stop offset="1" stop-color="#07060c"/></linearGradient>
+  <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#171222" stop-opacity=".97"/><stop offset="1" stop-color="#09080f" stop-opacity=".97"/></linearGradient>
+  <linearGradient id="violet"><stop stop-color="#6d28d9"/><stop offset=".55" stop-color="#b78aff"/><stop offset="1" stop-color="#6d28d9"/></linearGradient>
+  <linearGradient id="gold"><stop stop-color="#7c5b2a"/><stop offset=".5" stop-color="#e4c27b"/><stop offset="1" stop-color="#8b6b38"/></linearGradient>
+  <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0V38" fill="none" stroke="#a78bfa" stroke-opacity=".075"/></pattern>
+  <pattern id="marble" width="300" height="230" patternUnits="userSpaceOnUse"><path d="M-20 180 Q60 130 100 155 T220 90 T340 40 M-30 40 Q60 75 120 30 T280 70" fill="none" stroke="#b7a7c8" stroke-opacity=".07" stroke-width="2"/></pattern>
+  <style>
+    .head{font:700 29px Arial,sans-serif;fill:#f2ecff}.sub{font:16px Arial,sans-serif;fill:#b9accd}
+    .body{font:19px Arial,sans-serif;fill:#e8e0f3}.muted{font:15px Arial,sans-serif;fill:#9f91b5}
+    .tiny{font:13px monospace;fill:#a99abb;letter-spacing:2px}
+    .value{font:700 34px Arial,sans-serif;fill:#c6a5ff}
+    .panel{fill:url(#panel);stroke:#594078;stroke-width:2}
+    .line{stroke:#6e5292;stroke-opacity:.55;stroke-width:1.5}
+    .tag{fill:#211832;stroke:#7656a5;stroke-width:1.2}
+    .tagtext{font:16px Arial,sans-serif;fill:#eee7f8}
+    .accent{fill:#c5a4ff}
+  </style>
+</defs>
+
+<!-- Background -->
+<rect width="1600" height="1780" rx="24" fill="url(#bg)"/>
+<rect width="1600" height="1780" rx="24" fill="url(#grid)"/>
+<rect width="1600" height="1780" rx="24" fill="url(#marble)"/>
+<g opacity=".16" fill="#8e7b9e">
+  <path d="M980 0h110v110H980zM1090 0h110v110h-110zM1200 0h110v110h-110zM1310 0h110v110h-110z"/>
+  <path d="M1035 55h55v55h-55zM1145 55h55v55h-55zM1255 55h55v55h-55zM1365 55h55v55h-55z" fill="#08070c"/>
+</g>
+
+<!-- Header -->
+<rect x="28" y="28" width="1544" height="300" rx="22" fill="#08070d" stroke="url(#violet)" stroke-width="2"/>
+<path d="M28 260 Q350 170 600 260 T1100 220 T1572 150" fill="none" stroke="#8b5cf6" stroke-opacity=".22" stroke-width="3"/>
+<g fill="none" stroke="url(#violet)" stroke-width="2" filter="url(#glow)">
+  <path d="M70 75h170v170H70z" rx="18"/>
+  <path d="M70 75h170v170H70z" stroke-opacity=".45"/>
+</g>
+<!-- abstract emblem, deliberately no profile photo -->
+<g transform="translate(155 160)" fill="none" stroke="url(#gold)" stroke-width="5">
+  <path d="M0-66 L58-33 L58 33 L0 66 L-58 33 L-58-33Z"/>
+  <path d="M0-43 L38-22 L38 22 L0 43 L-38 22 L-38-22Z" stroke-width="2"/>
+  <path d="M-22 0H22M0-22V22" stroke="#b99aff" stroke-width="3"/>
+  <circle r="9" fill="#b99aff" stroke="none"/>
+</g>
+<text x="285" y="142" font-family="Arial,sans-serif" font-size="94" font-weight="800" letter-spacing="16" fill="#f6f0ff" filter="url(#glow)">KILUX</text>
+<text x="292" y="184" class="sub" letter-spacing="6">CODE · LEARN · IMPROVE · REPEAT</text>
+<circle cx="302" cy="235" r="8" fill="#34d399"/>
+<text x="326" y="242" class="body">ONLINE</text>
+<text x="425" y="242" class="muted">| Desenvolvedor em formação · Tecnologia · Curiosidade</text>
+<text x="1510" y="88" text-anchor="end" class="tiny">PERSONAL DEVELOPER SPACE / 001</text>
+<text x="1510" y="270" text-anchor="end" class="tiny">KNOWLEDGE IS POWER</text>
+<path d="M285 274H1510" stroke="url(#violet)" stroke-width="2" opacity=".8">
+  <animate attributeName="opacity" values=".25;1;.25" dur="3s" repeatCount="indefinite"/>
+</path>
+
+<!-- About -->
+<rect x="28" y="354" width="920" height="210" rx="18" class="panel"/>
+<text x="66" y="405" class="head">◈  SOBRE MIM</text>
+<path d="M66 425H910" class="line"/>
+<text x="66" y="468" class="body">Explorando programação, sistemas operacionais, automação e IA.</text>
+<text x="66" y="504" class="body">Aprendendo na prática: entender a lógica, construir e melhorar.</text>
+<text x="66" y="540" class="muted">“Sempre em busca de evoluir.”</text>
+
+<!-- Coding time -->
+<rect x="976" y="354" width="596" height="210" rx="18" class="panel"/>
+<text x="1016" y="405" class="head">◷  TEMPO DE CÓDIGO</text>
+<text x="1016" y="472" class="value">≈ 1.000 HORAS</text>
+<text x="1018" y="510" class="sub">Estimativa acumulada · aproximadamente 2–3 anos</text>
+<g transform="translate(1020 532)" fill="#7c3aed" opacity=".8">
+  <rect x="0" y="-17" width="12" height="17" rx="2"/><rect x="22" y="-30" width="12" height="30" rx="2"/>
+  <rect x="44" y="-22" width="12" height="22" rx="2"/><rect x="66" y="-42" width="12" height="42" rx="2"/>
+  <rect x="88" y="-29" width="12" height="29" rx="2"/><rect x="110" y="-50" width="12" height="50" rx="2"/>
+  <rect x="132" y="-35" width="12" height="35" rx="2"/><rect x="154" y="-58" width="12" height="58" rx="2"/>
+  <rect x="176" y="-44" width="12" height="44" rx="2"/>
+</g>
+<text x="1518" y="540" text-anchor="end" class="tiny">ESTIMATIVA PESSOAL</text>
+
+<!-- Technologies -->
+<rect x="28" y="590" width="920" height="390" rx="18" class="panel"/>
+<text x="66" y="642" class="head">⌘  TECNOLOGIAS</text>
+<text x="910" y="642" text-anchor="end" class="tiny">FOCO DE APRENDIZADO · DISTRIBUIÇÃO ILUSTRATIVA</text>
+<path d="M66 663H910" class="line"/>
+<g class="body">
+  <text x="76" y="715">Python</text><text x="76" y="775">Java</text><text x="76" y="835">JavaScript</text><text x="76" y="895">C</text>
+</g>
+<g class="muted" text-anchor="end">
+  <text x="880" y="715">50%</text><text x="880" y="775">30%</text><text x="880" y="835">10%</text><text x="880" y="895">10%</text>
+</g>
+<g fill="#2b203b">
+  <rect x="250" y="695" width="570" height="18" rx="9"/><rect x="250" y="755" width="570" height="18" rx="9"/>
+  <rect x="250" y="815" width="570" height="18" rx="9"/><rect x="250" y="875" width="570" height="18" rx="9"/>
+</g>
+<g fill="url(#violet)">
+  <rect x="250" y="695" width="285" height="18" rx="9"/><rect x="250" y="755" width="171" height="18" rx="9"/>
+  <rect x="250" y="815" width="57" height="18" rx="9"/><rect x="250" y="875" width="57" height="18" rx="9"/>
+</g>
+<text x="76" y="945" class="muted">Percentuais visuais de foco, editáveis conforme sua experiência.</text>
+
+<!-- Tools / AI -->
+<rect x="976" y="590" width="596" height="390" rx="18" class="panel"/>
+<text x="1016" y="642" class="head">✧  FERRAMENTAS &amp; IA</text>
+<path d="M1016 663H1532" class="line"/>
+<g>
+  <rect x="1018" y="692" width="230" height="62" rx="12" class="tag"/><text x="1040" y="731" class="tagtext">Cloud Code</text>
+  <rect x="1265" y="692" width="265" height="62" rx="12" class="tag"/><text x="1287" y="731" class="tagtext">Visual Studio Code</text>
+  <rect x="1018" y="772" width="230" height="62" rx="12" class="tag"/><text x="1040" y="811" class="tagtext">Git &amp; GitHub</text>
+  <rect x="1265" y="772" width="265" height="62" rx="12" class="tag"/><text x="1287" y="811" class="tagtext">Docker</text>
+  <rect x="1018" y="852" width="230" height="62" rx="12" class="tag"/><text x="1040" y="891" class="tagtext">Obsidian</text>
+  <rect x="1265" y="852" width="265" height="62" rx="12" class="tag"/><text x="1287" y="891" class="tagtext">Free LLM APIs</text>
+</g>
+<text x="1018" y="947" class="muted">Ferramentas e ambientes de trabalho.</text>
+
+<!-- OS -->
+<rect x="28" y="1006" width="500" height="235" rx="18" class="panel"/>
+<text x="66" y="1058" class="head">▣  SISTEMAS OPERACIONAIS</text>
+<path d="M66 1078H490" class="line"/>
+<g class="body">
+ <text x="72" y="1130">Windows</text><text x="72" y="1180">Arch Linux</text>
+ <text x="286" y="1130">Ubuntu / WSL</text><text x="286" y="1180">Debian</text>
+</g>
+<g class="muted">
+ <text x="72" y="1152">Principal</text><text x="72" y="1202">Exploração</text>
+ <text x="286" y="1152">Laboratório</text><text x="286" y="1202">Linux</text>
+</g>
+
+<!-- IBM -->
+<rect x="556" y="1006" width="500" height="235" rx="18" class="panel"/>
+<text x="594" y="1058" class="head">✧  APRENDIZADO &amp; CERTIFICAÇÕES</text>
+<path d="M594 1078H1018" class="line"/>
+<text x="594" y="1145" font-family="Arial,sans-serif" font-size="58" font-weight="bold" fill="#4d9fff">IBM</text>
+<text x="770" y="1125" class="body">SkillsBuild</text>
+<text x="770" y="1158" class="muted">Trilhas de aprendizado</text>
+<text x="594" y="1205" class="muted">Espaço reservado para certificados concluídos.</text>
+
+<!-- Projects -->
+<rect x="1084" y="1006" width="488" height="235" rx="18" class="panel"/>
+<text x="1122" y="1058" class="head">⌘  PROJETOS</text>
+<path d="M1122 1078H1534" class="line"/>
+<text x="1122" y="1120" class="body">MNEMOSYNE</text>
+<text x="1122" y="1145" class="muted">Conhecimento pessoal · Obsidian</text>
+<text x="1122" y="1180" class="body">Home Network Monitoring</text>
+<text x="1122" y="1205" class="muted">Laboratório de rede doméstica</text>
+
+<!-- Contribution visual -->
+<rect x="28" y="1267" width="1544" height="330" rx="18" class="panel"/>
+<text x="66" y="1320" class="head">⌁  CONTRIBUIÇÕES &amp; CONSTÂNCIA</text>
+<text x="1530" y="1320" text-anchor="end" class="tiny">ILUSTRAÇÃO DECORATIVA · NÃO É O HISTÓRICO REAL DO GITHUB</text>
+<path d="M66 1340H1530" class="line"/>
+<g transform="translate(70 1370)">
+  <!-- contribution heatmap -->
+  <g id="heat">
+    <rect x="0" y="0" width="22" height="22" rx="4" fill="#251b35"/>
+    <rect x="31" y="0" width="22" height="22" rx="4" fill="#4c2c78"/>
+    <rect x="62" y="0" width="22" height="22" rx="4" fill="#7544b8"/>
+    <rect x="93" y="0" width="22" height="22" rx="4" fill="#332047"/>
+    <rect x="124" y="0" width="22" height="22" rx="4" fill="#9b6be0"/>
+    <rect x="155" y="0" width="22" height="22" rx="4" fill="#251b35"/>
+    <rect x="186" y="0" width="22" height="22" rx="4" fill="#5d3590"/>
+    <rect x="217" y="0" width="22" height="22" rx="4" fill="#251b35"/>
+    <rect x="248" y="0" width="22" height="22" rx="4" fill="#7544b8"/>
+    <rect x="279" y="0" width="22" height="22" rx="4" fill="#3b2852"/>
+    <rect x="310" y="0" width="22" height="22" rx="4" fill="#9b6be0"/>
+    <rect x="341" y="0" width="22" height="22" rx="4" fill="#251b35"/>
+    <rect x="372" y="0" width="22" height="22" rx="4" fill="#5d3590"/>
+    <rect x="403" y="0" width="22" height="22" rx="4" fill="#7544b8"/>
+    <rect x="434" y="0" width="22" height="22" rx="4" fill="#251b35"/>
+    <rect x="465" y="0" width="22" height="22" rx="4" fill="#9b6be0"/>
+    <rect x="496" y="0" width="22" height="22" rx="4" fill="#3b2852"/>
+    <rect x="527" y="0" width="22" height="22" rx="4" fill="#5d3590"/>
+    <rect x="558" y="0" width="22" height="22" rx="4" fill="#251b35"/>
+    <rect x="589" y="0" width="22" height="22" rx="4" fill="#7544b8"/>
+    <rect x="620" y="0" width="22" height="22" rx="4" fill="#9b6be0"/>
+    <rect x="651" y="0" width="22" height="22" rx="4" fill="#251b35"/>
+    <rect x="682" y="0" width="22" height="22" rx="4" fill="#4c2c78"/>
+    <rect x="713" y="0" width="22" height="22" rx="4" fill="#7544b8"/>
+    <rect x="744" y="0" width="22" height="22" rx="4" fill="#251b35"/>
+    <rect x="775" y="0" width="22" height="22" rx="4" fill="#9b6be0"/>
+    <rect x="806" y="0" width="22" height="22" rx="4" fill="#5d3590"/>
+    <rect x="837" y="0" width="22" height="22" rx="4" fill="#251b35"/>
+    <rect x="868" y="0" width="22" height="22" rx="4" fill="#7544b8"/>
+    <rect x="899" y="0" width="22" height="22" rx="4" fill="#4c2c78"/>
+    <rect x="930" y="0" width="22" height="22" rx="4" fill="#9b6be0"/>
+    <rect x="961" y="0" width="22" height="22" rx="4" fill="#251b35"/>
+    <rect x="992" y="0" width="22" height="22" rx="4" fill="#5d3590"/>
+    <rect x="1023" y="0" width="22" height="22" rx="4" fill="#7544b8"/>
+    <rect x="1054" y="0" width="22" height="22" rx="4" fill="#251b35"/>
+    <rect x="1085" y="0" width="22" height="22" rx="4" fill="#9b6be0"/>
+    <rect x="1116" y="0" width="22" height="22" rx="4" fill="#4c2c78"/>
+    <rect x="1147" y="0" width="22" height="22" rx="4" fill="#7544b8"/>
+    <rect x="1178" y="0" width="22" height="22" rx="4" fill="#251b35"/>
+    <rect x="1209" y="0" width="22" height="22" rx="4" fill="#5d3590"/>
+    <rect x="1240" y="0" width="22" height="22" rx="4" fill="#9b6be0"/>
+    <rect x="1271" y="0" width="22" height="22" rx="4" fill="#251b35"/>
+  </g>
+  <g fill="#251b35">
+    <rect x="0" y="34" width="22" height="22" rx="4"/><rect x="31" y="34" width="22" height="22" rx="4"/>
+    <rect x="62" y="34" width="22" height="22" rx="4"/><rect x="93" y="34" width="22" height="22" rx="4"/>
+    <rect x="124" y="34" width="22" height="22" rx="4"/><rect x="155" y="34" width="22" height="22" rx="4"/>
+    <rect x="186" y="34" width="22" height="22" rx="4"/><rect x="217" y="34" width="22" height="22" rx="4"/>
+    <rect x="248" y="34" width="22" height="22" rx="4"/><rect x="279" y="34" width="22" height="22" rx="4"/>
+    <rect x="310" y="34" width="22" height="22" rx="4"/><rect x="341" y="34" width="22" height="22" rx="4"/>
+    <rect x="372" y="34" width="22" height="22" rx="4"/><rect x="403" y="34" width="22" height="22" rx="4"/>
+    <rect x="434" y="34" width="22" height="22" rx="4"/><rect x="465" y="34" width="22" height="22" rx="4"/>
+    <rect x="496" y="34" width="22" height="22" rx="4"/><rect x="527" y="34" width="22" height="22" rx="4"/>
+    <rect x="558" y="34" width="22" height="22" rx="4"/><rect x="589" y="34" width="22" height="22" rx="4"/>
+    <rect x="620" y="34" width="22" height="22" rx="4"/><rect x="651" y="34" width="22" height="22" rx="4"/>
+    <rect x="682" y="34" width="22" height="22" rx="4"/><rect x="713" y="34" width="22" height="22" rx="4"/>
+    <rect x="744" y="34" width="22" height="22" rx="4"/><rect x="775" y="34" width="22" height="22" rx="4"/>
+    <rect x="806" y="34" width="22" height="22" rx="4"/><rect x="837" y="34" width="22" height="22" rx="4"/>
+    <rect x="868" y="34" width="22" height="22" rx="4"/><rect x="899" y="34" width="22" height="22" rx="4"/>
+    <rect x="930" y="34" width="22" height="22" rx="4"/><rect x="961" y="34" width="22" height="22" rx="4"/>
+    <rect x="992" y="34" width="22" height="22" rx="4"/><rect x="1023" y="34" width="22" height="22" rx="4"/>
+    <rect x="1054" y="34" width="22" height="22" rx="4"/><rect x="1085" y="34" width="22" height="22" rx="4"/>
+    <rect x="1116" y="34" width="22" height="22" rx="4"/><rect x="1147" y="34" width="22" height="22" rx="4"/>
+    <rect x="1178" y="34" width="22" height="22" rx="4"/><rect x="1209" y="34" width="22" height="22" rx="4"/>
+    <rect x="1240" y="34" width="22" height="22" rx="4"/><rect x="1271" y="34" width="22" height="22" rx="4"/>
+  </g>
+</g>
+<!-- stylized snake path -->
+<path d="M95 1500 C170 1435 240 1550 315 1490 S455 1435 525 1500 S665 1550 740 1490 S880 1435 950 1500 S1090 1550 1165 1490 S1300 1440 1450 1500"
+ fill="none" stroke="#b58aff" stroke-width="13" stroke-linecap="round" stroke-dasharray="2 1" opacity=".9" filter="url(#glow)">
+ <animate attributeName="stroke-dashoffset" values="0;-70" dur="7s" repeatCount="indefinite"/>
+</path>
+<g fill="#e9ddff" filter="url(#glow)"><circle cx="95" cy="1500" r="7"/><circle cx="1450" cy="1500" r="7"/></g>
+<text x="70" y="1555" class="tiny">KEEP SHOWING UP · KEEP BUILDING</text>
+<text x="1530" y="1555" text-anchor="end" class="tiny">CONTRIBUTION SNAKE INSPIRED VISUAL</text>
+
+<!-- footer -->
+<path d="M28 1630H1572" stroke="url(#violet)" stroke-width="2"/>
+<text x="800" y="1695" text-anchor="middle" font-family="monospace" font-size="22" letter-spacing="6" fill="#c6a5ff">KILUXX@GITHUB</text>
+<text x="800" y="1735" text-anchor="middle" class="tiny">STAY CURIOUS · BUILD WITH PURPOSE</text>
+</svg>

@@ -1,5 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="520" height="150" viewBox="0 0 520 150">
-<rect x="2" y="2" width="516" height="146" rx="15" fill="#09090f" stroke="#49356c"/>
-<g font-family="Arial,sans-serif"><text x="28" y="88" font-size="62" font-weight="bold" fill="#4d9fff">IBM</text><text x="230" y="58" font-size="22" fill="#eee8fa">SkillsBuild</text><text x="230" y="88" font-size="15" fill="#bca9d9">TRILHA DE APRENDIZADO</text><text x="230" y="116" font-size="14" fill="#a78bfa">EM DESENVOLVIMENTO</text></g>
-<path d="M25 105H185M25 113H185M25 121H185" stroke="#4d9fff" stroke-width="3" opacity=".6"/>
-</svg>
