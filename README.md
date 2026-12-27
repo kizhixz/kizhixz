@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://kizhixz.github.io/odin-site/"><img src="imagens/odin.jpg" alt="Odin, de elmo com chifres, entre seus dois corvos" width="100%"></a>
+  <a href="https://kizhixz.github.io/odin-site/"><img src="imagens/odin.jpg" alt="Odin, de elmo com chifres, entre seus dois corvos brancos" width="100%"></a>
 </p>
 
 # Eduardo
